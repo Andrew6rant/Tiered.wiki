@@ -3,11 +3,17 @@ Items in _italics_ are not implemented yet. Feel free to suggest or pull request
 **Tiers:**
 
 * Common
+  - White or Gray Text
 * _Uncommon_
+  - Green Text
 * Rare
+  - Blue Text
 * Epic
+  - Purple Text
 * Legendary
+  - Gold Text
 * _Arcane_
+  - Red Text
 
 
 **Armor Modifiers:**
