@@ -1,4 +1,4 @@
-Items in _italics_ are not implemented yet.
+Items in _italics_ are not implemented yet. Feel free to suggest or pull request any new modifiers
 
 **Tiers:**
 
@@ -8,6 +8,7 @@ Items in _italics_ are not implemented yet.
 * Epic
 * Legendary
 * _Arcane_
+
 
 **Armor Modifiers:**
 
@@ -23,15 +24,20 @@ Items in _italics_ are not implemented yet.
 * Extended
 * Lucky
 * Hasteful
+* Powerful
 * Swift
 
 **Weapon Modifiers:**
 
 * Berserk
+* _Bulky_
 * Critical
 * Dull
+* _Heavy_
 * Keen
+* _Ruthless_
 * Sharp
+* _Weak_
 
 
 
