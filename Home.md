@@ -76,4 +76,17 @@ Arcane:
 
 ***
 
-_**Accessory modifiers**_
+Potential / Planned Features:
+
+* Accessories and accessory modifiers
+* Custom attributes that negate specific damage sources (fire, falling, void, etc)
+* Custom attribute that makes it so you cannot trample crops
+* Multiple attributes per item
+* Attributes that level up with use
+* Attributes that level up by combining two of the same attribute
+* Transfer attributes between items
+* Set bonuses
+* Elytra attributes
+* Boat / minecart attributes
+* Horse armor / saddle attributes
+* Food attributes
