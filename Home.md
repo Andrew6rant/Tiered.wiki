@@ -1,1 +1,79 @@
-Welcome to the tiered wiki!
+Items in _italics_ are not implemented yet. Feel free to suggest or pull request any new modifiers
+
+**Tiers:**
+
+* Junk - Gray Text
+* Common - White Text
+* Uncommon - Green Text
+* Rare - Blue Text
+* Epic - Dark Purple Text
+* Legendary - Gold Text
+* _Arcane_ - Red Text
+
+
+***
+
+
+**Armor Modifiers:**
+
+Junk:
+* Dented (-1 armor)
+
+Common:
+* Heavy (+10% knockback resistance)
+
+Uncommon:
+* Reinforced (+2 armor)
+* Steppy (+0.5 block step height) **boots and leggings only**
+
+Rare:
+* Fortified (+25% armor)
+* Unchained (-2 armor, +25% attack damage)
+
+Epic:
+* Resilient (+1 health)
+
+Legendary:
+* _None yet_
+
+Arcane:
+* _None yet_
+
+
+***
+
+
+**Tool / Weapon Modifiers:**
+
+Junk:
+* Dull (-15% attack damage)
+* Slow (-15% attack speed)
+* Sluggish (-25% attack speed)
+
+Common:
+* Quick (+25% attack speed)
+* Sharp (+15% attack damage)
+
+Uncommon:
+* Tiny (+50% attack speed, -2 reach, -2 attack range, -50% size)
+* Small (+25% attack speed, -1 reach, -1 attack range, -25% size)
+* Large (-25% attack speed, +1 reach, +1 attack range, +25% size)
+* Massive (-50% attack speed, +2 reach, +2 attack range, +50% size)
+
+Rare:
+* Gargantuan (-75% attack speed, +3 reach, +3 attack range, +75% size)
+* Nimble (+10% attack speed, +1 reach, +1 attack range)
+
+Epic:
+* Daring (-50% max health, +100% attack damage)
+
+Legendary:
+* _None yet_
+
+Arcane:
+* _None yet_
+
+
+***
+
+_**Accessory modifiers**_
