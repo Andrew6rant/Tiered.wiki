@@ -79,8 +79,11 @@ Arcane:
 Potential / Planned Features:
 
 * Accessories and accessory modifiers
-* Custom attributes that negate specific damage sources (fire, falling, void, etc)
-* Custom attribute that makes it so you cannot trample crops
+* Attributes that negate specific damage sources (fire, falling, void, etc)
+* Attribute so you cannot trample crops
+* Attribute that makes you exhaust quicker / slower
+* Attribute that changes the item's durability
+* Attributes dependent on player's current y-value, light level, biome, or dimension
 * Multiple attributes per item
 * Attributes that level up with use
 * Attributes that level up by combining two of the same attribute
@@ -89,5 +92,4 @@ Potential / Planned Features:
 * Attributes that can only be obtained via loot chests, mob drops, or forged / crafted
 * Player luck factoring into rarity calculation
 * Make rarity tiers and percentages data-driven
-* Dimension-specific attributes
 * Elytra, boat, minecart, horse armor, saddle, and food attributes
