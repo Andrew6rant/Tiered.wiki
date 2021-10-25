@@ -2,13 +2,13 @@ Items in _italics_ are not implemented yet. Feel free to suggest or pull request
 
 **Tiers:**
 
-* Junk - Gray Text
-* Common - White Text
-* Uncommon - Green Text
-* Rare - Blue Text
-* Epic - Dark Purple Text
-* Legendary - Gold Text
-* _Arcane_ - Red Text
+* Junk - (25%) - Gray Text 
+* Common - (35%) - White Text
+* Uncommon - (20%) - Green Text
+* Rare - (12%) - Blue Text
+* Epic - (6%) - Dark Purple Text
+* Legendary - (2%) - Gold Text
+* _Arcane_ - (???) - Red Text
 
 
 ***
