@@ -86,7 +86,8 @@ Potential / Planned Features:
 * Attributes that level up by combining two of the same attribute
 * Transfer attributes between items
 * Set bonuses
-* Elytra attributes
-* Boat / minecart attributes
-* Horse armor / saddle attributes
-* Food attributes
+* Attributes that can only be obtained via loot chests, mob drops, or forged / crafted
+* Player luck factoring into rarity calculation
+* Make rarity tiers and percentages data-driven
+* Dimension-specific attributes
+* Elytra, boat, minecart, horse armor, saddle, and food attributes
