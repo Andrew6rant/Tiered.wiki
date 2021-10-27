@@ -21,6 +21,7 @@ Junk:
 * Dented (-1 armor)
 * Leaded (+1 armor, -5% movement speed, -0.5 block step height) **boots only**
 * _Tired (-5% movement speed)_
+* _Polar (+1 armor when in a cold biome, -1 armor when in a warm biome)_
 
 Common:
 * Armored (+1 armor)
@@ -39,13 +40,13 @@ Rare:
 * _Rooted (+3.5 armor when standing still, -5% movement speed)_
 * _Solar (+2 armor when exposed to the sun)_
 * _Lunar (+2 armor when exposed to the moon, +5% movement speed when exposed to the full or new moon)_
-* _Polar (+1 armor when in a cold biomne)_
 
 Epic:
 * Resilient (+1 health)
 * _Luminescent (emits dynamic light)_
 * _Ethereal (slow fall when not sneaking)_
 * _Satiated (hunger drops 10% slower)_
+* _Slick (+20% movement speed, ice-like reduced friction on all blocks) **boots only**_
 
 Legendary:
 * _Elusive (+0.1sec invincibility frame, +15% movement speed, +10% movement speed for 3sec after being hit)_
