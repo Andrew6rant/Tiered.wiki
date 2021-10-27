@@ -15,11 +15,12 @@ Items in _italics_ are not implemented yet. Feel free to suggest or pull request
 
 
 **Armor Modifiers:**
-Many of these are also on shields
+Many of these are also on shields _and elytra_
 
 Junk:
 * Dented (-1 armor)
 * Leaded (+1 armor, -5% movement speed, -0.5 block step height) **boots only**
+* _Tired (-5% movement speed)_
 
 Common:
 * Armored (+1 armor)
@@ -30,19 +31,27 @@ Common:
 Uncommon:
 * Reinforced (+2 armor)
 * Steppy (+0.5 block step height) **boots and leggings only**
+* _Vulnerable (-1 armor when standing still, +1 armor when moving)_
 
 Rare:
 * Fortified (+25% armor)
 * Unchained (-2 armor, +25% attack damage)
+* _Rooted (+3.5 armor when standing still, -5% movement speed)_
+* _Solar (+2 armor when exposed to the sun)_
+* _Lunar (+2 armor when exposed to the moon, +5% movement speed when exposed to the full or new moon)_
+* _Polar (+1 armor when in a cold biomne)_
 
 Epic:
 * Resilient (+1 health)
+* _Luminescent (emits dynamic light)_
+* _Ethereal (slow fall when not sneaking)_
+* _Satiated (hunger drops 10% slower)_
 
 Legendary:
-* _None yet_
+* _Elusive (+0.1sec invincibility frame, +15% movement speed, +10% movement speed for 3sec after being hit)_
 
 Arcane:
-* _None yet_
+* _Ravenous (eating rotten flesh restores durability, +30% resistance to undead mobs)_
 
 
 ***
