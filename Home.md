@@ -66,27 +66,29 @@ Junk:
 * Sluggish (-25% attack speed)
 
 Common:
-* Quick (+25% attack speed)
-* Keen (+10% attack damage)
-* Sharp (+15% attack damage)
-* Lucky (+10% luck) **fishing rods only)**
 * Critical (-15% attack damage, +25% crit chance) **swords and axes only**
+* Hasteful (+10% dig speed) **pickaxes, axes, shovels, and hoes only**
+* Keen (+10% attack damage) **swords and axes only**
+* Lucky (+10% luck) **fishing rods only)**
+* Quick (+25% attack speed)
+* Sharp (+15% attack damage)
 
 Uncommon:
-* Tiny (+50% attack speed, -2 reach, -2 attack range, -50% size)
-* Small (+25% attack speed, -1 reach, -1 attack range, -25% size)
+* Extended (+1 reach, +1 attack range)
 * Large (-25% attack speed, +1 reach, +1 attack range, +25% size)
 * Massive (-50% attack speed, +2 reach, +2 attack range, +50% size)
-* Hasteful (+10% dig speed) **pickaxes, axes, shovels, and hoes only**
+* Small (+25% attack speed, -1 reach, -1 attack range, -25% size)
+* Swift (+10% dig speed, +5% movement speed) **pickaxes, axes, shovels, and hoes only**
+* Tiny (+50% attack speed, -2 reach, -2 attack range, -50% size)
 
 Rare:
+* Brutal (-10% attack speed, -1 reach, -1 attack range, +25% attack damage) **swords and axes only**
 * Gargantuan (-75% attack speed, +3 reach, +3 attack range, +75% size)
 * Nimble (+10% attack speed, +1 reach, +1 attack range)
-* Brutal (-10% attack speed, -1 reach, -1 attack range, +25% attack damage) **swords and axes only**
 
 Epic:
-* Daring (-50% max health, +100% attack damage)
 * Breakneck (+25% attack speed, +2 reach, +2 attack range)
+* Daring (-50% max health, +100% attack damage)
 
 Legendary:
 * _None yet_
@@ -97,20 +99,18 @@ Arcane:
 
 ***
 
-Potential / Planned Features:
+Potential / Planned Features (in order of importance):
 
+* Attributes that can only be obtained via loot chests, mob drops, or forged / crafted
 * Accessories and accessory modifiers
-* Attributes that negate specific damage sources (fire, falling, void, etc)
-* Attribute so you cannot trample crops
+* Player luck factoring into rarity calculation
 * Attribute that makes you exhaust quicker / slower
-* Attribute that changes the item's durability
-* Attributes dependent on player's current y-value, light level, biome, or dimension
 * Multiple attributes per item
 * Attributes that level up with use
 * Attributes that level up by combining two of the same attribute
 * Transfer attributes between items
 * Set bonuses
-* Attributes that can only be obtained via loot chests, mob drops, or forged / crafted
-* Player luck factoring into rarity calculation
-* Make rarity tiers and percentages data-driven
-* Elytra, boat, minecart, horse armor, saddle, hostile mob, passive mob, and food attributes
+* Attributes dependent on player's current y-value, light level, biome, or dimension
+* Attributes that negate specific damage sources (fire, falling, void, etc)
+* Attribute that changes the item's durability
+* Elytra, boat, minecart, horse armor, saddle, and mob attributes
