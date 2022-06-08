@@ -1,18 +1,5 @@
 Items in _italics_ are not implemented yet. Feel free to suggest or pull request any new modifiers
 
-**Tiers:**
-
-* Junk - Gray Text 
-* Common - White Text
-* Uncommon - Green Text
-* Rare - Aqua Text
-* Epic - Light Purple Text
-* Legendary - Gold Text
-* _Arcane - Red Text_
-
-
-***
-
 ## Armor Modifiers:
 NOTE: Higher weight is more common
 |Weight|Name|Attribute(s)|Applied to:|
@@ -48,47 +35,37 @@ _1 (Legendary)_|_Elusive_|_+0.1sec invincibility frame, +15% movement speed, +10
 _??? (Arcane)_|_Ravenous_|_Eating rotten flesh restores durability, +30% resistance to undead mobs_|_Helmets, Chestplates, Leggings, Boots_
 
 
-***
+## Tool / Weapon Modifiers:
 
-
-**Tool / Weapon Modifiers:**
-
-Junk:
-* Dull (-15% attack damage)
-* Slow (-15% attack speed)
-* Sluggish (-25% attack speed)
-
-Common:
-* Critical (-15% attack damage, +25% crit chance) **swords and axes only**
-* Hasteful (+10% dig speed) **pickaxes, axes, shovels, and hoes only**
-* Keen (+10% attack damage) **swords and axes only**
-* Lucky (+10% luck) **fishing rods only)**
-* Quick (+25% attack speed)
-* Sharp (+15% attack damage)
-
-Uncommon:
-* Extended (+1 reach, +1 attack range)
-* Large (-25% attack speed, +1 reach, +1 attack range, +25% size)
-* Massive (-50% attack speed, +2 reach, +2 attack range, +50% size)
-* Small (+25% attack speed, -1 reach, -1 attack range, -25% size)
-* Swift (+10% dig speed, +5% movement speed) **pickaxes, axes, shovels, and hoes only**
-* Tiny (+50% attack speed, -2 reach, -2 attack range, -50% size)
-
-Rare:
-* Brutal (-10% attack speed, -1 reach, -1 attack range, +25% attack damage) **swords and axes only**
-* Gargantuan (-75% attack speed, +3 reach, +3 attack range, +75% size)
-* Nimble (+10% attack speed, +1 reach, +1 attack range)
-
-Epic:
-* Breakneck (+25% attack speed, +2 reach, +2 attack range)
-* Daring (-50% max health, +100% attack damage)
-
-Legendary:
-* _None yet_
-
-Arcane:
-* _None yet_
-
+|Weight|Name|Attribute(s)|Applied to:|
+|----|----|----|----|
+4 (Junk)|Dull|-15% attack damage|Axes, Swords
+4 (Junk)|Slow|-15% attack speed|Axes, Swords, Pickaxes, Shovels, Hoes
+2 (Junk)|Sluggish|-25% attack speed|Axes, Swords, Pickaxes, Shovels, Hoes
+||
+8 (Common)|Critical|-15% attack damage, +25% crit chance|Axes, Swords
+8 (Common)|Hasteful|+10% dig speed|Axes, Pickaxes, Shovels, Hoes
+8 (Common)|Keen|+10% attack damage|Axes, Swords, Pickaxes, Shovels, Hoes
+8 (Common)|Lucky|+10% luck|Fishing Rods
+6 (Common)|Quick|+25% attack speed|Axes, Swords, Pickaxes, Shovels, Hoes
+6 (Common)|Sharp|+15% attack damage|Axes, Swords, Pickaxes, Shovels, Hoes
+||
+5 (Uncommon)|Extended|+1 reach, +1 attack range|Axes, Swords, Pickaxes, Shovels, Hoes
+5 (Uncommon)|Large|-25% attack speed, +1 reach, +1 attack range, +25% size|Axes, Swords, Pickaxes, Shovels, Hoes
+4 (Uncommon)|Massive|-50% attack speed, +2 reach, +2 attack range, +50% size|Axes, Swords, Pickaxes, Shovels, Hoes
+5 (Uncommon)|Small|+25% attack speed, -1 reach, -1 attack range, -25% size|Axes, Swords, Pickaxes, Shovels, Hoes
+5 (Uncommon)|Swift|+10% dig speed, +5% movement speed|Axes, Pickaxes, Shovels, Hoes
+4 (Uncommon)|Tiny|+50% attack speed, -2 reach, -2 attack range, -50% size|Axes, Swords, Pickaxes, Shovels, Hoes
+||
+3 (Rare)|Brutal|-10% attack speed, -1 reach, -1 attack range, +25% attack damage|Axes, Swords, Hoes
+3 (Rare)|Gargantuan|-75% attack speed, +3 reach, +3 attack range, +75% size|Axes, Swords, Pickaxes, Shovels, Hoes
+3 (Rare)|Nimble|+10% attack speed, +1 reach, +1 attack range|Axes, Swords, Pickaxes, Shovels, Hoes
+||
+2 (Epic)|Breakneck|+25% attack speed, +2 reach, +2 attack range|Axes, Swords, Pickaxes, Shovels, Hoes
+2 (Epic)|Daring|-50% max health, +100% attack damage|Axes, Swords
+||
+1 (Legendary)|None yet||
+??? (Arcane)|None yet||
 
 ***
 
