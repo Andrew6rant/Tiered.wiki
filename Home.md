@@ -15,8 +15,8 @@ Items in _italics_ are not implemented yet. Feel free to suggest or pull request
 
 ## Armor Modifiers:
 NOTE: Higher weight is more common
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Weight&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Name | Attribute(s) |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Applied&nbsp;to:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|
-|:---|:---|----|----|
+|Weight|Name|Attribute(s)|Applied to:|
+|----|----|----|----|
 4 (Junk)|Dented|-1 armor|Helmets, Chestplates, Leggings, Boots
 4 (Junk)|Leaded|+1 armor, -5% movement speed, -0.5 block step height|Boots
 _2 (Junk)_|_Tired_|_-5% movement speed_|_Helmets, Chestplates, Leggings, Boots, Shields, Elytra_
