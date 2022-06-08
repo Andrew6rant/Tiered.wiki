@@ -39,17 +39,21 @@ _??? (Arcane)_|_Ravenous_|_Eating rotten flesh restores durability, +30% resista
 
 |Weight|Name|Attribute(s)|Applied to:|
 |----|----|----|----|
+_1 (Junk)_|_Cursed_|_-25% luck_|_Fishing Rods_
+_3 (Junk)_|_Blighted_|_-10% luck_|_Fishing Rods_
 4 (Junk)|Dull|-15% attack damage|Axes, Swords
 4 (Junk)|Slow|-15% attack speed|Axes, Swords, Pickaxes, Shovels, Hoes
 2 (Junk)|Sluggish|-25% attack speed|Axes, Swords, Pickaxes, Shovels, Hoes
+_4 (Junk)_|_Unlucky_|_-5% luck_|_Fishing Rods_
 ||
 8 (Common)|Critical|-15% attack damage, +25% crit chance|Axes, Swords
 8 (Common)|Hasteful|+10% dig speed|Axes, Pickaxes, Shovels, Hoes
 8 (Common)|Keen|+10% attack damage|Axes, Swords, Pickaxes, Shovels, Hoes
-8 (Common)|Lucky|+10% luck|Fishing Rods
+8 (Common)|Lucky|+5% luck|Fishing Rods
 6 (Common)|Quick|+25% attack speed|Axes, Swords, Pickaxes, Shovels, Hoes
 6 (Common)|Sharp|+15% attack damage|Axes, Swords, Pickaxes, Shovels, Hoes
 ||
+_4 (Uncommon)_|Blessed|_+10% luck_|_Fishing Rods_
 5 (Uncommon)|Extended|+1 reach, +1 attack range|Axes, Swords, Pickaxes, Shovels, Hoes
 5 (Uncommon)|Large|-25% attack speed, +1 reach, +1 attack range, +25% size|Axes, Swords, Pickaxes, Shovels, Hoes
 4 (Uncommon)|Massive|-50% attack speed, +2 reach, +2 attack range, +50% size|Axes, Swords, Pickaxes, Shovels, Hoes
@@ -57,15 +61,20 @@ _??? (Arcane)_|_Ravenous_|_Eating rotten flesh restores durability, +30% resista
 5 (Uncommon)|Swift|+10% dig speed, +5% movement speed|Axes, Pickaxes, Shovels, Hoes
 4 (Uncommon)|Tiny|+50% attack speed, -2 reach, -2 attack range, -50% size|Axes, Swords, Pickaxes, Shovels, Hoes
 ||
+_3 (Rare)_|Hallowed|_+15% luck_|_Fishing Rods_
+_3 (Rare)_|_Bloody_|_+15% attack damage for 3sec after attacking_|_Axes, Swords, Hoes_
 3 (Rare)|Brutal|-10% attack speed, -1 reach, -1 attack range, +25% attack damage|Axes, Swords, Hoes
 3 (Rare)|Gargantuan|-75% attack speed, +3 reach, +3 attack range, +75% size|Axes, Swords, Pickaxes, Shovels, Hoes
 3 (Rare)|Nimble|+10% attack speed, +1 reach, +1 attack range|Axes, Swords, Pickaxes, Shovels, Hoes
 ||
+_2 (Epic)_|Sacred|_+20% luck_|_Fishing Rods_
 2 (Epic)|Breakneck|+25% attack speed, +2 reach, +2 attack range|Axes, Swords, Pickaxes, Shovels, Hoes
 2 (Epic)|Daring|-50% max health, +100% attack damage|Axes, Swords
 ||
-1 (Legendary)|None yet||
-??? (Arcane)|None yet||
+_1 (Legendary)_|Exalted|_+25% luck_|_Fishing Rods_
+_1 (Legendary)_|_Bloodthirsty_|_+10% attack speed, +20% attack damage if previously attacked in the last 5sec_|_Axes, Swords_
+||
+_??? (Arcane)_|None yet||
 
 ***
 
